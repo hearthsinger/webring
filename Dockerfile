@@ -1,4 +1,4 @@
-FROM node:24.19-bookworm
+FROM node:24.22-bookworm
 
 LABEL org.opencontainers.image.source="https://github.com/hearthsinger/webring"
 LABEL org.opencontainers.image.description="A really bad webring server"
